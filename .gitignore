@@ -1,0 +1,8 @@
+# build artifacts
+*.o
+*.exe
+student_manager
+student_manager.exe
+
+# runtime data
+students.csv
